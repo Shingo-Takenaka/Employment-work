@@ -5,9 +5,9 @@ Field::Field()
     : m_model(-1)
 {   
     //Map.x
-    m_fieldPos = VGet(0.0f, -100.0f, 0.0f);
-    m_fieldRot = VGet(0.0f, 0.0f, 0.0f);
-    m_fieldScale = VGet(0.25f, 0.25f, 0.25f);
+    m_fieldPos = VGet(0.0f, -10.0f, 0.0f);
+    m_fieldRot = VGet(0.0f, DX_PI_F / 2.0f, 0.0f);
+    m_fieldScale = VGet(0.1f, 0.1f, 0.1f);
 
 
     Load();
